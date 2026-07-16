@@ -17,7 +17,7 @@ search.addEventListener("click", searching);
 async function getLongLat(city) {
     try {
         const response = await fetch(
-            `http://api.openweathermap.org/geo/1.0/direct?q=${city}&limit=5&appid=${apiKey}`
+            `https://api.openweathermap.org/geo/1.0/direct?q=${city}&limit=5&appid=${apiKey}`
         );
         const data = await response.json();
         console.log(data);
